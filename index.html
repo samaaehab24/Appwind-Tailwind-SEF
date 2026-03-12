@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appwind</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo-white.svg">
+    <!--tailwind link-->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!--google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="space-y-20">
+    <header class="w-full bg-white/70 z-10 top-0 fixed px-4 py-3 shadow-md shadow-black-200 backdrop-blur-md">
+        <div class="container mx-auto">
+            <nav class="flex justify-between items-center">
+                <img src="images/logo.svg" alt="logo">
+                <ul class="hidden lg:flex gap-8">
+                    <li class="transition hover:text-purple-600 hover:cursor-pointer text-[17px] font-medium text-gray-600">Home</li>
+                    <li class="transition hover:text-purple-600 hover:cursor-pointer text-[17px] font-medium text-gray-600">Services</li>
+                    <li class="transition hover:text-purple-600 hover:cursor-pointer text-[17px] font-medium text-gray-600">Our Work</li>
+                    <li class="transition hover:text-purple-600 hover:cursor-pointer text-[17px] font-medium text-gray-600">Our Team</li>
+                    <li class="transition hover:text-purple-600 hover:cursor-pointer text-[17px] font-medium text-gray-600">Contact Us</li>
+                </ul>
+                <button class="hidden lg:flex bg-purple-600 text-white rounded-2xl px-4 py-3 transition hover:shadow-md hover:shadow-purple-300">Get a Consultation</button>
+                <button class="lg:hidden text-2xl text-gray-700" id="btnMenu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </nav>
+            <div id="mobileMenu" class="hidden flex flex-col mt-4 space-y-4 lg:hidden">
+            
+                <a class="mobile-link transition hover:text-purple-600 hover:cursor-pointer text-[17px] font-medium text-gray-600">Home</a>
+                <a class="mobile-link transition hover:text-purple-600 hover:cursor-pointer text-[17px] font-medium text-gray-600">Services</a>
+                <a class="mobile-link transition hover:text-purple-600 hover:cursor-pointer text-[17px] font-medium text-gray-600">Our Work</a>
+                <a class="mobile-link transition hover:text-purple-600 hover:cursor-pointer text-[17px] font-medium text-gray-600">Our Team</a>
+                <a class="mobile-link transition hover:text-purple-600 hover:cursor-pointer text-[17px] font-medium text-gray-600">Contact Us</a>
+            
+                <button class="bg-purple-600 text-white rounded-xl py-3 w-full transition hover:shadow-md hover:shadow-purple-300">
+                    Get a Consultation
+                </button>
+            
+            </div>
+        </div>
+    </header>
+    <main class="min-h-screen pt-8 bg-gradient-to-r from-pink-100/40 via-blue-100/20 to-blue-200/20 px-8 pb-10">
+        <div class="container mx-auto">
+            <div class="flex justify-between ">
+                <div class="w-full lg:w-1/2 space-y-8">
+                    <h1 class="text-[58px] font-bold ">Smart <span class="text-purple-600">Finance Management</span> for the Digital Age</h1>
+                    <p class="text-gray-600  text-lg">Our smart financial solutions help individuals and businesses manage transactions, monitor balances, and make
+                        faster
+                        financial decisions with ease.</p>
+                    <div class="flex flex-col justify-between lg:flex-row"><!--cards icons-->
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 text-lg"></i>
+                            <p class="text-gray-500">10+ Years Experience</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 text-lg"></i>
+                            <p class="text-gray-500">+500 Trusted Clients</p>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 text-lg"></i>
+                            <p class="text-gray-500">Secure & Smart Platform</p>
+                        </div>
+                    </div><!--cards icons-->
+                    <div class="flex flex-col md:flex-row gap-8 "><!--home-btns-->
+                        <button class="bg-purple-600 text-white rounded-2xl py-4 px-6 text-lg font-medium tracking-widest transition hover:shadow-lg hover:shadow-purple-300 hover:bg-purple-700 ">Get Started Now</button>
+                        <div class="border-2 border-gray-600 rounded-2xl py-4 px-6 space-x-2 transition hover:text-purple-600 hover:border-purple-600">
+                            <i class="fa-solid fa-circle-play text-xl"></i>
+                            <button class="  text-lg font-medium tracking-widest">Watch
+                                the Video</button>
+                        </div>
+                    </div><!--home-btns-->
+                </div><!--text-home-->
+                <div class="hidden lg:block lg:w-1/2 relative mt-6"><!--home-img-->
+                    <div class="size-96 rounded-full bg-[radial-gradient(circle,_rgba(168,85,247,0.4),_transparent_70%)]   absolute right-0 top-16 blur-sm"></div>
+                    <img src="images/hero-img.jpg" alt="home-img" class="absolute w-[250px] h-[500px] border-4 border-white rounded-3xl shadow-md shadow-black/30 right-16">
+                    <div class="flex items-center bg-white p-4 w-[200px] rounded-2xl space-x-2 absolute bottom-12 right-56 shadow-lg shadow-black-300">
+                        <div class="w-[50px] h-[50px] rounded-full bg-green-100"><i class="fa-solid fa-users text-green-500 mt-3 ml-3 text-xl"></i></div>
+                        <div>
+                            <p class="text-gray-600">Happy Clients</p>
+                            <p class="text-2xl font-bold mt-1">+500</p>
+                        </div>
+                    </div>
+                </div><!--home-img-->
+            </div>
+        </div>
+    </main>
+    <section>
+        <div class="container mx-auto">
+            <div class="flex flex-col justify-center items-center">
+                <h2 class="font-bold text-4xl mb-2 text-center">Our Smart Financial Services</h2>
+                <p class="text-gray-600 text-lg mb-2 text-center">We provide powerful financial tools that help individuals and businesses manage their money.</p>
+                <div class="w-24 h-[4px] bg-purple-600 rounded-lg text-center "></div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 max-w-8xl mx-auto gap-12 mt-12">
+                    <div class="border-2 border-gray-200 p-6  rounded-xl  w-[350px] space-y-4  transition group hover:border-blue-600 hover:shadow-2xl hover:shadow-black/30"><!--card-->
+                        <div class="w-16 h-16 bg-blue-100 rounded-lg flex justify-center items-center p-2 transition group-hover:bg-blue-600"><i class="fa-solid fa-money-check-dollar text-3xl text-blue-600 group-hover:text-white"></i></div>
+                        <h2 class="text-2xl font-bold">Transaction Management</h2>
+                        <p class="text-gray-600">Easily manage and track all your financial transactions in one secure place.</p>
+                        <div>
+                            <div class="flex gap-4">
+                                <i class="fa-solid fa-check text-green-500 text-lg"></i>
+                                <p class="text-gray-600">Send & Receive Money</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <i class="fa-solid fa-check text-green-500 text-lg"></i>
+                                <p class="text-gray-600">Instant Transfers</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <i class="fa-solid fa-check text-green-500 text-lg"></i>
+                                <p class="text-gray-600">Real-time Balance Updates</p>
+                            </div>
+                        </div>
+                    </div><!--card-->
+                    <div class="border-2 border-gray-200 p-6  rounded-xl w-[350px] space-y-4 transition group hover:border-purple-600 hover:shadow-2xl hover:shadow-black/30"><!--card-->
+                        <div class="w-16 h-16 bg-purple-100 rounded-lg flex justify-center items-center p-2 transition group-hover:bg-purple-600"><i class="fa-solid fa-chart-pie text-3xl text-purple-600 group-hover:text-white"></i></div>
+                        <h2 class="text-2xl font-bold">Financial Insights & Analytics</h2>
+                        <p class="text-gray-600">Monitor your income and expenses with smart analytics and visual reports.</p>
+                        <div>
+                            <div class="flex gap-4">
+                                <i class="fa-solid fa-check text-green-500 text-lg"></i>
+                                <p class="text-gray-600">Income & Expense Tracking</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <i class="fa-solid fa-check text-green-500 text-lg"></i>
+                                <p class="text-gray-600">Financial Reports</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <i class="fa-solid fa-check text-green-500 text-lg"></i>
+                                <p class="text-gray-600">Smart Spending Insights</p>
+                            </div>
+                        </div>
+                    </div><!--card-->
+                    <div class="border-2 border-gray-200 p-6 rounded-xl w-[350px] space-y-4 transition group hover:border-pink-600 hover:shadow-2xl hover:shadow-black/30"><!--card-->
+                        <div class="w-16 h-16 bg-pink-100 rounded-lg flex justify-center items-center p-2 transition group-hover:bg-pink-600"><i class="fa-solid fa-user-lock text-3xl text-pink-600 group-hover:text-white"></i></div>
+                        <h2 class="text-2xl font-bold">Secure Account Verification</h2>
+                        <p class="text-gray-600">Protect your financial account with secure identity and email verification.</p>
+                        <div>
+                            <div class="flex gap-4">
+                                <i class="fa-solid fa-check text-green-500 text-lg"></i>
+                                <p class="text-gray-600">Advanced Security Protection</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <i class="fa-solid fa-check text-green-500 text-lg"></i>
+                                <p class="text-gray-600">ID Verification</p>
+                            </div>
+                            <div class="flex gap-4">
+                                <i class="fa-solid fa-check text-green-500 text-lg"></i>
+                                <p class="text-gray-600">Email Confirmation</p>
+                            </div>
+                        </div>
+                    </div><!--card-->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="bg-gradient-to-r from-pink-300/70 via-purple-400/70 to-purple-600/70 p-8 py-12">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 max-w-4xl mx-auto text-center gap-12 ">
+                <div>
+                    <h1 class="text-white text-6xl font-bold mb-4">+500</h1>
+                    <p class="text-gray-500 text-xl font-medium">Clients Worldwide</p>
+                </div>
+                <div>
+                    <h1 class="text-white text-6xl font-bold mb-4">+1000</h1>
+                    <p class="text-gray-500 text-xl font-medium">Projects Completed</p>
+                </div>
+                <div>
+                    <h1 class="text-white text-6xl font-bold mb-4">+50</h1>
+                    <p class="text-gray-500 text-xl font-medium">Marketing Experts</p>
+                </div>
+                <div>
+                    <h1 class="text-white text-6xl font-bold mb-4">+10</h1>
+                    <p class="text-gray-500 text-xl font-medium">Years of Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container mx-auto">
+            <div class="text-center p-8">
+                <h2 class="font-bold text-4xl mb-2  text-center">Our Creative Team</h2>
+                <p class="text-gray-600 text-lg mb-2 text-center">An elite group of the best digital marketing experts.</p>
+                <div class="w-24 h-[4px] bg-purple-600 rounded-lg mx-auto text-center"></div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 max-w-6xl mx-auto text-center gap-8 mt-12"><!--cards-->
+                    <div class="shadow-lg rounded-2xl transition duration-300 group hover:shadow-2xl hover:shadow-black/30"><!--card-->
+                        <div class="relative bg-gradient-to-br from-blue-600/60 via-blue-500/60 to-purple-500/60 rounded-t-2xl flex justify-center items-center h-56"><!--img-card-->
+                            <i class="fa-solid fa-circle-user text-8xl text-white"></i>
+                            <div class="flex justify-center items-center gap-6 absolute bg-blue-500/70 top-0 left-0 bottom-0 right-0 rounded-t-2xl opacity-0 transition duration-300 group-hover:opacity-100">
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-facebook-f text-lg text-blue-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-twitter text-lg text-blue-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-linkedin-in text-lg text-blue-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                            </div>
+                        </div><!--img-card-->
+                        <div class="bg-white space-y-2 rounded-b-2xl  text-center p-6"><!--czrd-text-->
+                            <h2 class="text-xl font-bold">Ahmed Mohamed</h2>
+                            <p class="font-thin text-blue-600">Marketing Director</p>
+                            <p class="font-thin text-sm text-gray-500">10 years of experience in digital marketing</p>
+                        </div><!--card-text-->
+                    </div><!--card-->
+                    <div class="shadow-lg rounded-2xl transition duration-300 group hover:shadow-2xl hover:shadow-black/30"><!--card-->
+                        <div class="relative bg-gradient-to-br from-purple-600/60 via-purple-500/60 to-pink-500/60 rounded-t-2xl flex justify-center items-center h-56"><!--img-card-->
+                            <i class="fa-solid fa-circle-user text-8xl text-white"></i>
+                            <div class="flex justify-center items-center gap-6 absolute bg-purple-500/70 top-0 left-0 bottom-0 right-0 rounded-t-2xl  opacity-0 transition duration-300 group-hover:opacity-100">
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-facebook-f text-lg text-purple-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-twitter text-lg text-purple-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-linkedin-in text-lg text-purple-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                            </div>
+                        </div><!--img-card-->
+                        <div class="bg-white space-y-2 rounded-b-2xl text-center p-6"><!--czrd-text-->
+                            <h2 class="text-xl font-bold">Sara Ahmed</h2>
+                            <p class="font-thin text-purple-600">SEO Specialist</p>
+                            <p class="font-thin text-sm text-gray-500">Specialized in search engine optimization</p>
+                        </div><!--card-text-->
+                    </div><!--card-->
+                    <div class="shadow-lg rounded-2xl transition duration-300 group hover:shadow-2xl hover:shadow-black/30"><!--card-->
+                        <div class="relative bg-gradient-to-tl from-blue-500/60 via-blue-400/60 to-green-400/60 rounded-t-2xl flex justify-center items-center h-56"><!--img-card-->
+                            <i class="fa-solid fa-circle-user text-8xl text-white"></i>
+                            <div class="flex justify-center items-center gap-6 absolute bg-green-500/70 top-0 left-0 bottom-0 right-0 rounded-t-2xl opacity-0 transition duration-300 group-hover:opacity-100">
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-facebook-f text-lg text-green-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-twitter text-lg text-green-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-linkedin-in text-lg text-green-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                            </div>
+                        </div><!--img-card-->
+                        <div class="bg-white space-y-2 rounded-b-2xl  text-center p-6"><!--czrd-text-->
+                            <h2 class="text-xl font-bold">Mohamed Ali</h2>
+                            <p class="font-thin text-green-600">Web Developer</p>
+                            <p class="font-thin text-sm text-gray-500">Expert in web development</p>
+                        </div><!--card-text-->
+                    </div><!--card-->
+                    <div class="shadow-lg rounded-2xl transition duration-300 group hover:shadow-2xl hover:shadow-black/30"><!--card-->
+                        <div class="relative bg-gradient-to-tl from-orange-600/60 via-orange-500/70 to-yellow-400/60 rounded-t-2xl flex justify-center items-center h-56"><!--img-card-->
+                            <i class="fa-solid fa-circle-user text-8xl text-white"></i>
+                            <div class="flex justify-center items-center gap-6 absolute bg-orange-500/60 top-0 left-0 bottom-0 right-0 rounded-t-2xl opacity-0 transition duration-300 group-hover:opacity-100">
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-facebook-f text-lg text-orange-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-twitter text-lg text-orange-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                                <div class="size-10 rounded-full bg-white flex justify-center items-center group transition duration-300 hover:cursor-pointer hover:opacity-70"><i class="fa-brands fa-linkedin-in text-lg text-orange-400 transition duration-300 group-hover:opacity-70 hover:cursor-pointer"></i></div>
+                            </div>
+                        </div><!--img-card-->
+                        <div class="bg-white space-y-2 rounded-b-2xl  text-center p-6"><!--czrd-text-->
+                            <h2 class="text-xl font-bold">Noura Khaled</h2>
+                            <p class="font-thin text-orange-600">Graphic Designer</p>
+                            <p class="font-thin text-sm text-gray-500">Specialized in visual identity design</p>
+                        </div><!--card-text-->
+                    </div><!--card-->
+                </div><!--cards-->
+            </div>
+        </div>
+    </section>
+    <footer class="bg-gray-800 p-8 pt-10">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="bg-gray-700/70 flex flex-col rounded-2xl p-8"><!--form-->
+                    <h2 class="mb-4 text-white text-2xl font-bold">Contact Us</h2>
+                    <form action="" class=" flex flex-col gap-6">
+                        <input type="text" name="" id="" placeholder="Full Name" class="p-4 rounded-xl bg-gray-500/70 placeholder:font-thin placeholder:text-md focus:ring-4 focus:ring-purple-600 focus:outline-none">
+                        <input type="email" name="" id="" placeholder="Email Address" class="p-4 rounded-xl bg-gray-500/70 placeholder:font-thin placeholder:text-md focus:ring-4 focus:ring-purple-600 focus:outline-none">
+                        <textarea name="" id="" placeholder="Your Message..." rows="4"class="p-4 rounded-xl bg-gray-500/70 placeholder:font-thin placeholder:text-md focus:ring-4 focus:ring-purple-600 focus:outline-none"></textarea>
+                        <button type="submit" class="bg-purple-600 text-white rounded-xl p-4 font-medium text-md transition duration-300 hover:bg-purple-700">Send Message</button>
+                    </form>
+                </div><!--form-->
+                <div><!--info-form-->
+                    <h2 class="mb-4 text-white text-2xl font-bold">Contact Information</h2>
+                    <div>
+                        <div class="flex items-center gap-4 mb-4"><!--1-->
+                            <div class="size-12 bg-purple-200/60 rounded-lg flex justify-center items-center"><i class="text-xl text-purple-600 fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <p class="text-gray-400 text-sm font-thin">Address</p>
+                                <p class="text-white text-md font-medium">Cairo, Egypt</p>
+                            </div>
+                        </div><!--1-->
+                        <div class="flex items-center gap-4 mb-4"><!--2-->
+                            <div class="size-12 bg-purple-200/60 rounded-lg flex justify-center items-center"><i class="text-xl text-purple-600 fa-solid fa-phone"></i></div>
+                            <div>
+                                <p class="text-gray-400 text-sm font-thin">Phone</p>
+                                <p class="text-white text-md font-medium">+20 123 456 7890</p>
+                            </div>
+                        </div><!--2-->
+                        <div class="flex items-center gap-4 mb-4"><!--3-->
+                            <div class="size-12 bg-purple-200/60 rounded-lg flex justify-center items-center"><i class="text-xl text-purple-600 fa-solid fa-envelope"></i></div>
+                            <div>
+                                <p class="text-gray-400 text-sm font-thin">Email</p>
+                                <p class="text-white text-md font-medium">info@digitalpro.com</p>
+                            </div>
+                        </div><!--3-->
+                    </div>
+                    <div class="flex justify-center items-center gap-3 bg-gradient-to-br from-purple-600/60 via-purple-500/60 to-pink-500/60 h-48 rounded-2xl" >
+                        <i class="fa-regular fa-map text-gray-400 text-4xl"></i>
+                        <p class=" text-gray-400 ">Site Map</p>
+                    </div>
+                </div><!--info-form-->
+            </div>
+            <hr class="border border-gray-400/20 my-8">
+            <div class="flex justify-between flex-col sm:flex-row">
+                <p class="text-gray-400 text-sm">© 2024 AppWind. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <i class="fa-brands fa-facebook-f text-2xl text-gray-400 transition duration-300 hover:text-gray-200 hover:cursor-pointer"></i>
+                    <i class="fa-brands fa-twitter text-2xl text-gray-400 transition duration-300 hover:text-gray-200 hover:cursor-pointer"></i>
+                    <i class="fa-brands fa-linkedin-in text-2xl text-gray-400 transition duration-300 hover:text-gray-200 hover:cursor-pointer"></i>
+                    <i class="fa-brands fa-instagram text-2xl text-gray-400 transition duration-300 hover:text-gray-200 hover:cursor-pointer"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
